@@ -51,14 +51,9 @@ const Home11 = () => {
                 Education Inclusion
               </h2>
               <p className="wow fadeInUp" data-wow-duration="1.5s" data-wow-delay="1.7s" style={{ fontSize: '16px', marginTop: '20px', maxWidth: '700px', margin: '20px auto', color: '#fff' }}>
-                Faced with the upsurge in socio-economic conditions and conflicts, vulnerable women and girls are exposed to many of the consequences of war. 
-                With a very low literacy rate, access to information and the development of means of defense remain a scourge. In November 2021, women, girls 
-                and young volunteers decided to take action through the Education Inclusion organization, setting themselves a clear, shared vision, mission and 
-                strategic objectives. Despite the recognition of the right to education and the formalization of free education in all public schools, several 
-                factors limit girls' and young people's access to education. Many schools were destroyed during the war, and populations were displaced, including 
-                teachers and pupils. In host areas, the level of economic vulnerability has prevented students from continuing their education. The Education 
-                Inclusive organization responds to society's urgent need for education as a fundamental pillar of life. The innovative and transformative actions 
-                of Education Inclusive are a wake-up call to the authorities.
+                Founded in November 2021, Education Inclusion empowers vulnerable women, girls, and youth affected by conflict through accessible education and literacy programs.
+                <br /><br />
+                We respond to the urgent need for education as a fundamental pillar of life, transforming communities and advocating for inclusive learning opportunities.
               </p>
               <div className="bottom-right" style={{ marginBottom: "140px" }}>
                 <div className="countdown-timer countdown-container">
