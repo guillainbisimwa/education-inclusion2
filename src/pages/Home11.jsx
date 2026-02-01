@@ -48,13 +48,17 @@ const Home11 = () => {
             </div>
             <div className="center-md">
               <h2 className="dez-title ml2 wow fadeInUp" data-wow-duration="1.5s" data-wow-delay="1.5s">
-                Youth Center for Peace
-                <br />
-                and Development
+                Education Inclusion
               </h2>
               <p className="wow fadeInUp" data-wow-duration="1.5s" data-wow-delay="1.7s" style={{ fontSize: '16px', marginTop: '20px', maxWidth: '700px', margin: '20px auto', color: '#fff' }}>
-                Promoting the well-being of vulnerable people affected by conflicts in North and South Kivu provinces, 
-                particularly women, youth and children, through protection and community development actions.
+                Faced with the upsurge in socio-economic conditions and conflicts, vulnerable women and girls are exposed to many of the consequences of war. 
+                With a very low literacy rate, access to information and the development of means of defense remain a scourge. In November 2021, women, girls 
+                and young volunteers decided to take action through the Education Inclusion organization, setting themselves a clear, shared vision, mission and 
+                strategic objectives. Despite the recognition of the right to education and the formalization of free education in all public schools, several 
+                factors limit girls' and young people's access to education. Many schools were destroyed during the war, and populations were displaced, including 
+                teachers and pupils. In host areas, the level of economic vulnerability has prevented students from continuing their education. The Education 
+                Inclusive organization responds to society's urgent need for education as a fundamental pillar of life. The innovative and transformative actions 
+                of Education Inclusive are a wake-up call to the authorities.
               </p>
               <div className="bottom-right" style={{ marginBottom: "140px" }}>
                 <div className="countdown-timer countdown-container">
@@ -136,14 +140,14 @@ const Home11 = () => {
               </li>
             </ul>
             <p className="copyright-text wow fadeInUp" data-wow-duration="1.5s" data-wow-delay="2s">
-              © {new Date().getFullYear()} YCPD{" "}
+              © {new Date().getFullYear()} Education Inclusion{" "}
               <i
                 className="fa fa-heart"
                 onClick={(e) => {
                   e.target.classList.toggle("heart-blast");
                 }}
               ></i>{" "}
-              Youth Center for Peace and Development
+              Empowering Through Education
             </p>
           </div>
         </div>
